@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Adzra Maisa Fayyadh — Portfolio</title>
+  <meta name="description" content="Personal portfolio of Adzra Maisa Fayyadh E2023 — student, designer, and creative thinker." />
+  <meta property="og:title" content="Adzra Maisa Fayyadh" />
+  <meta property="og:description" content="Personal portfolio of Adzra Maisa Fayyadh E2023." />
+  <meta property="og:type" content="website" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="base.css">
+
+</head>
+<body>
+
+  <!-- ===== NAV ===== -->
+  <nav>
+    <span class="nav-brand">Adzra Maisa</span>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#gallery">Gallery</a></li>
+      <li><a href="#portfolio">Portfolio</a></li>
+      <li><a href="#contact">Contact</a></li>
+      <li><button id="theme-toggle" aria-label="Toggle dark mode"></button></li>
+    </ul>
+    <button class="hamburger" id="hamburger" aria-label="Open menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- ===== HERO ===== -->
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-text reveal">
+        <div class="hero-tag">E2023 · Student &amp; Creator</div>
+        <h1>Hi, I'm <span>Adzra Maisa</span><br>Fayyadh.</h1>
+        <p class="hero-sub">
+Hi, I'm Adzra Maisa Fayyadh. By day, I’m an Informatics Engineering student crafting smart digital experiences. By night (and weekends), I’m a sports enthusiast who believes that high performance in coding starts with a disciplined, active lifestyle. Always chasing progress, both in the IDE and on the field.        </p>
+        <div class="hero-ctas">
+          <a href="#portfolio" class="btn btn-primary">View My Work</a>
+          <a href="#contact" class="btn btn-outline">Get in Touch</a>
+        </div>
+      </div>
+      <div class="hero-image reveal">
+        <div class="placeholder-avatar">
+            <img src="asset/profile.jpeg" alt="profile-picture" class="avatar-img" />
+        </div>
+      </div>
+    </section>
+
+    <div class="divider"></div>
+
+    <!-- ===== ABOUT ===== -->
+    <section id="about">
+      <div class="reveal">
+        <p class="section-eyebrow">About Me</p>
+        <h2 class="section-title">Who I Am</h2>
+        <p class="section-desc">A driven student with a curiosity for technology, design, and community — always looking for ways to make a meaningful impact.</p>
+      </div>
+
+      <div class="about-grid reveal">
+        <div>
+          <p style="color: var(--text-muted); font-size: 0.95rem; margin-bottom: 1.5rem;">
+            I'm Adzra Maisa Fayyadh, an undergraduate student (Class of E2023) passionate about blending technology with creativity. From organizing academic events to photographing meaningful moments, I believe every experience is worth documenting and sharing.
+          </p>
+          <p style="color: var(--text-muted); font-size: 0.95rem; margin-bottom: 2rem;">
+            My journey spans project management, design thinking, and tech exploration — always with the goal of contributing to something bigger than myself.
+          </p>
+          <a href="#" class="btn btn-outline" style="font-size:0.85rem; padding:12px 22px;">
+            ↓ Download Resume (PDF)
+          </a>
+
+          <!-- Timeline -->
+          <div class="timeline" style="margin-top: 2.5rem;">
+            <div class="timeline-item">
+              <div class="timeline-year">2023</div>
+              <div class="timeline-dot"></div>
+              <div class="timeline-content">
+                <h4>Started University</h4>
+                <p>Enrolled in E2023 batch — began academic journey</p>
+              </div>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-year">2023</div>
+              <div class="timeline-dot"></div>
+              <div class="timeline-content">
+                <h4>Joined Student Organization</h4>
+                <p>Active member of campus committee & event team</p>
+              </div>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-year">2024</div>
+              <div class="timeline-dot"></div>
+              <div class="timeline-content">
+                <h4>Project Lead</h4>
+                <p>Led community service &amp; design project initiatives</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div>
+          <h3 style="font-family:'Plus Jakarta Sans',sans-serif; font-size:1rem; font-weight:600; margin-bottom:1.5rem; color:var(--text-primary);">Skills</h3>
+          <div class="skills-grid">
+            <div class="skill-group">
+              <h4>Technical</h4>
+              <div class="skill-badges">
+                <span class="badge">HTML & CSS</span>
+                <span class="badge">JavaScript</span>
+                <span class="badge">Figma</span>
+                <span class="badge">Adobe Lightroom</span>
+                <span class="badge">Git</span>
+              </div>
+            </div>
+            <div class="skill-group">
+              <h4>Soft Skills</h4>
+              <div class="skill-badges">
+                <span class="badge">Project Management</span>
+                <span class="badge">Public Speaking</span>
+                <span class="badge">Team Leadership</span>
+                <span class="badge">Content Writing</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="divider"></div>
+
+    <!-- ===== GALLERY ===== -->
+    <section id="gallery">
+  <div class="reveal">
+    <p class="section-eyebrow">Photo Gallery</p>
+    <h2 class="section-title">Captured Moments</h2>
+    <p class="section-desc">A visual journal of academic activities, community involvement, and personal milestones.</p>
+  </div>
+
+  <div class="gallery-grid reveal">
+    
+    <div class="gallery-card">
+      <a href="formal.html" target="_blank" rel="noopener" class="gallery-link">
+        <div class="gallery-card-inner">
+          <div class="gallery-icon">📸</div>
+          <span class="gallery-label">Professional / Formal</span>
+        </div>
+      </a>
+    </div>
+
+    <div class="gallery-card">
+      <a href="academic.html" target="_blank" rel="noopener" class="gallery-link">
+        <div class="gallery-card-inner">
+          <div class="gallery-icon">🎓</div>
+          <span class="gallery-label">Academic Activities</span>
+        </div>
+      </a>
+    </div>
+
+    <div class="gallery-card">
+      <a href="personal.html" target="_blank" rel="noopener" class="gallery-link">
+        <div class="gallery-card-inner">
+          <div class="gallery-icon">🌿</div>
+          <span class="gallery-label">Personal Moments</span>
+        </div>
+      </a>
+    </div>
+
+    <div class="gallery-card">
+      <a href="highlights.html" target="_blank" rel="noopener" class="gallery-link">
+        <div class="gallery-card-inner">
+          <div class="gallery-icon">✨</div>
+          <span class="gallery-label">Highlights</span>
+        </div>
+      </a>
+    </div>
+
+  </div>
+  
+  <p style="font-size:0.8rem; color:var(--text-muted); margin-top:1rem; text-align:center;">
+    Replace the cards above with your actual photos — see setup guide below.
+  </p>
+</section>
+
+<div class="divider"></div>
+
+    <!-- ===== PORTFOLIO ===== -->
+    <section id="portfolio">
+      <div class="reveal">
+        <p class="section-eyebrow">Portfolio</p>
+        <h2 class="section-title">Selected Projects</h2>
+        <p class="section-desc">A mix of tech, design, community, and management projects that define my academic journey.</p>
+      </div>
+
+      <div class="projects-grid reveal">
+        <div class="project-card">
+          <p class="project-tag">Tech</p>
+          <h3>Personal Portfolio Website</h3>
+          <p>Designed and built a responsive portfolio using modern web technologies to showcase work and connect with the community.</p>
+          <div class="project-tools">
+            <span class="tool-chip">HTML</span>
+            <span class="tool-chip">CSS</span>
+            <span class="tool-chip">JavaScript</span>
+          </div>
+        </div>
+        <div class="project-card">
+          <p class="project-tag">Management</p>
+          <h3>Campus Event Coordination</h3>
+          <p>Led a multi-department committee to organize an annual student fair with 500+ attendees and multiple sponsor partnerships.</p>
+          <div class="project-tools">
+            <span class="tool-chip">Event Planning</span>
+            <span class="tool-chip">Team Leadership</span>
+          </div>
+        </div>
+        <div class="project-card">
+          <p class="project-tag">Community Service</p>
+          <h3>Digital Literacy Workshop</h3>
+          <p>Facilitated a free 2-day workshop introducing basic digital tools and online safety practices to underserved communities.</p>
+          <div class="project-tools">
+            <span class="tool-chip">Facilitation</span>
+            <span class="tool-chip">Content Design</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="divider"></div>
+
+    <!-- ===== CONTACT ===== -->
+    <section id="contact">
+      <div class="reveal">
+        <p class="section-eyebrow">Contact</p>
+        <h2 class="section-title">Let's Connect</h2>
+        <p class="section-desc">Have a project idea, collaboration, or just want to say hi? Send a message and I'll get back to you soon.</p>
+      </div>
+
+      <div class="contact-grid reveal">
+        <div class="contact-info">
+          <h3>Reach Out</h3>
+          <p>Open to freelance projects, academic collaborations, and community initiatives.</p>
+          <div class="social-links">
+            <a href="https://linkedin.com" class="social-link" target="_blank" rel="noopener">
+              <svg class="social-icon" viewBox="0 0 24 24"><path d="M19 0h-14c-2.76 0-5 2.24-5 5v14c0 2.76 2.24 5 5 5h14c2.76 0 5-2.24 5-5v-14c0-2.76-2.24-5-5-5zm-11 19h-3v-10h3v10zm-1.5-11.27c-.97 0-1.75-.79-1.75-1.76s.78-1.75 1.75-1.75 1.75.78 1.75 1.75-.78 1.76-1.75 1.76zm13.5 11.27h-3v-5.6c0-1.34-.03-3.07-1.87-3.07-1.87 0-2.16 1.46-2.16 2.97v5.7h-3v-10h2.88v1.37h.04c.4-.76 1.38-1.56 2.84-1.56 3.04 0 3.6 2 3.6 4.59v5.6z"/></svg>
+              LinkedIn
+            </a>
+            <a href="https://github.com/adzramaisa" class="social-link" target="_blank" rel="noopener">
+              <svg class="social-icon" viewBox="0 0 24 24"><path d="M12 0c-6.63 0-12 5.37-12 12 0 5.3 3.44 9.8 8.21 11.39.6.11.82-.26.82-.58v-2.03c-3.34.73-4.04-1.61-4.04-1.61-.54-1.38-1.33-1.75-1.33-1.75-1.09-.74.08-.73.08-.73 1.2.08 1.84 1.24 1.84 1.24 1.07 1.83 2.81 1.3 3.5 1 .1-.78.42-1.3.76-1.6-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.13-.3-.54-1.52.12-3.18 0 0 1-.32 3.3 1.23a11.5 11.5 0 0 1 3-.4c1.02.005 2.04.14 3 .4 2.28-1.55 3.29-1.23 3.29-1.23.66 1.66.25 2.88.12 3.18.77.84 1.24 1.91 1.24 3.22 0 4.61-2.81 5.63-5.49 5.92.43.37.81 1.1.81 2.22v3.29c0 .32.21.7.82.58C20.56 21.79 24 17.3 24 12c0-6.63-5.37-12-12-12z"/></svg>
+              GitHub
+            </a>
+            <a href="https://instagram.com/adzramaisaa" class="social-link" target="_blank" rel="noopener">
+              <svg class="social-icon" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 1.17.054 1.97.24 2.43.403a4.92 4.92 0 0 1 1.772 1.153 4.902 4.902 0 0 1 1.153 1.772c.163.46.349 1.26.403 2.43.058 1.266.07 1.646.07 4.85s-.012 3.584-.07 4.85c-.054 1.17-.24 1.97-.403 2.43a4.92 4.92 0 0 1-1.153 1.772 4.902 4.902 0 0 1-1.772 1.153c-.46.163-1.26.349-2.43.403-1.266.058-1.646.07-4.85.07s-3.584-.012-4.85-.07c-1.17-.054-1.97-.24-2.43-.403a4.92 4.92 0 0 1-1.772-1.153 4.902 4.902 0 0 1-1.153-1.772c-.163-.46-.349-1.26-.403-2.43C2.175 15.747 2.163 15.367 2.163 12s.012-3.584.07-4.85c.054-1.17.24-1.97.403-2.43A4.902 4.902 0 0 1 3.79 2.948a4.92 4.92 0 0 1 1.772-1.153c.46-.163 1.26-.349 2.43-.403C9.268 1.337 9.648 1.325 12 1.325zm0 2.122c-3.163 0-3.529.013-4.797.07-1.16.053-1.792.245-2.21.405a3.78 3.78 0 0 0-1.4.91 3.78 3.78 0 0 0-.91 1.4c-.16.418-.352 1.05-.405 2.21-.057 1.268-.07 1.634-.07 4.797s.013 3.529.07 4.797c.053 1.16.245 1.792.405 2.21.21.545.498 1.003.91 1.4.397.412.855.7 1.4.91.418.16 1.05.352 2.21.405 1.268.057 1.634.07 4.797.07s3.529-.013 4.797-.07c1.16-.053 1.792-.245 2.21-.405a3.78 3.78 0 0 0 1.4-.91 3.78 3.78 0 0 0 .91-1.4c.16-.418.352-1.05.405-2.21.057-1.268.07-1.634.07-4.797s-.013-3.529-.07-4.797c-.053-1.16-.245-1.792-.405-2.21a3.78 3.78 0 0 0-.91-1.4 3.78 3.78 0 0 0-1.4-.91c-.418-.16-1.05-.352-2.21-.405C15.529 4.298 15.163 4.285 12 4.285zm0 3.578A4.136 4.136 0 1 1 12 16.137 4.136 4.136 0 0 1 12 7.863zm0 1.85a2.286 2.286 0 1 0 0 4.572 2.286 2.286 0 0 0 0-4.572zm5.338-3.265a.967.967 0 1 1 0 1.934.967.967 0 0 1 0-1.934z"/></svg>
+              Instagram
+            </a>
+          </div>
+        </div>
+
+        <form class="contact-form" onsubmit="handleSubmit(event)">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="name">Full Name</label>
+              <input type="text" id="name" placeholder="Your name" required />
+            </div>
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input type="email" id="email" placeholder="you@email.com" required />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="subject">Subject</label>
+            <input type="text" id="subject" placeholder="What's this about?" required />
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" placeholder="Write your message here..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary" style="align-self:flex-start;">
+            Send Message →
+          </button>
+          <p id="form-msg" style="font-size:0.85rem; color:var(--teal); display:none;">
+            ✅ Message sent! I'll get back to you soon.
+          </p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer>
+    <p>© 2024 <strong>Adzra Maisa Fayyadh E2023</strong> · Built with HTML, CSS &amp; passion.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
